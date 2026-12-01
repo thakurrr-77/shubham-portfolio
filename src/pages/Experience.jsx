@@ -1,4 +1,7 @@
 // src/pages/Experience.jsx
+import chitkaraLogo from "../assets/chitkara.png";
+import attackCapitalLogo from "../assets/attack-capital.png";
+
 export default function Experience() {
   return (
     <section
@@ -11,22 +14,22 @@ export default function Experience() {
 
       {/* Timeline Flow */}
       <div className="relative w-full max-w-5xl flex flex-col items-center">
-        {/* Row 1: APS */}
+        {/* Row 1: APS (edit school details here) */}
         <div className="bg-white/10 backdrop-blur-md p-4 sm:p-6 rounded-2xl flex flex-col items-center w-full max-w-xs sm:w-56 shadow-lg border border-white/20">
           <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-gray-300 flex items-center justify-center mb-3 overflow-hidden">
             <img src="/assets/aps.png" alt="APS" className="w-full h-full object-cover" />
           </div>
           <h3 className="font-semibold text-base sm:text-lg text-center text-black">
-            Army Public School, PRTC
+            BRJD Public School, BRJD
           </h3>
-          <p className="text-gray-800 text-sm mt-2 font-medium">Grades: 92.5%</p>
-          <p className="text-blue-600 text-xs mt-1 font-semibold">2019-20</p>
+          <p className="text-gray-800 text-sm mt-2 font-medium">Grades: 94.6%</p>
+          <p className="text-blue-600 text-xs mt-1 font-semibold">2019-21</p>
         </div>
 
         {/* Line down to MESKK */}
         <div className="w-1 h-8 sm:h-12 bg-black"></div>
 
-        {/* Row 2: MESKK */}
+        {/* Row 2: MESKK (edit school details here)
         <div className="bg-white/10 backdrop-blur-md p-4 sm:p-6 rounded-2xl flex flex-col items-center w-full max-w-xs sm:w-56 shadow-lg border border-white/20">
           <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-gray-300 flex items-center justify-center mb-3 overflow-hidden">
             <img src="/assets/meskk.png" alt="MESKK" className="w-full h-full object-cover" />
@@ -36,9 +39,9 @@ export default function Experience() {
           </h3>
           <p className="text-gray-800 text-sm mt-2 font-medium">Grades: 94.67%</p>
           <p className="text-blue-600 text-xs mt-1 font-semibold">2021-22</p>
-        </div>
+        </div> */}
 
-        {/* Diverging lines from MESKK - Hidden on mobile */}
+        {/* Diverging lines from Row 2 - Hidden on mobile */}
         <div className="hidden md:block relative w-full h-20 flex justify-center">
           <svg
             className="absolute top-0 left-1/2 -translate-x-1/2"
@@ -55,41 +58,61 @@ export default function Experience() {
         {/* Mobile: Simple line */}
         <div className="md:hidden w-1 h-8 bg-black"></div>
 
-        {/* Row 3: BMSIT and IITM */}
-        <div className="flex flex-col md:flex-row justify-between w-full max-w-4xl md:px-12  md:gap-8">
-          {/* BMSIT */}
+        {/* Row 3: Chitkara University and Sequoia */}
+        <div className="flex flex-col md:flex-row justify-between w-full max-w-4xl md:px-12 md:gap-8">
+          {/* Chitkara University */}
           <div className="flex flex-col items-center w-full md:w-auto">
             <div className="bg-white/10 backdrop-blur-md p-4 sm:p-6 rounded-2xl flex flex-col items-center w-full max-w-xs sm:w-56 shadow-lg border border-white/20">
-              <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-gray-300 flex items-center justify-center mb-3 overflow-hidden">
-                <img src="/assets/bmsitm.png" alt="BMSIT" className="w-full h-full object-cover" />
+              <div className="relative w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-white flex items-center justify-center mb-3 overflow-hidden border border-gray-200">
+                <img
+                  src={chitkaraLogo}
+                  alt="Chitkara University"
+                  className="w-full h-full object-contain p-1"
+                />
               </div>
               <h3 className="font-semibold text-base sm:text-lg text-center text-black">
-                Bachelor of Engineering in CSE, BMSIT&M
+                B.E. Computer Science, Chitkara University
               </h3>
-              <p className="text-gray-800 text-sm mt-2 font-medium">CGPA: 9.32</p>
-              <p className="text-blue-600 text-xs mt-1 font-semibold">2022-Present</p>
+              <p className="text-gray-800 text-sm mt-2 font-medium">CGPA: 9.38</p>
+              <p className="text-blue-600 text-xs mt-1 font-semibold">2022 – 2026</p>
             </div>
           </div>
 
-          {/* Mobile: Line between BMSIT and IITM */}
+          {/* Mobile: Line between Chitkara and Sequoia */}
           <div className="md:hidden w-1 h-8 bg-black self-center"></div>
 
-          {/* IITM */}
+          {/* Sequoia Consulting Group */}
           <div className="flex flex-col items-center w-full md:w-auto">
             <div className="bg-white/10 backdrop-blur-md p-4 sm:p-6 rounded-2xl flex flex-col items-center w-full max-w-xs sm:w-56 shadow-lg border border-white/20">
-              <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-gray-300 flex items-center justify-center mb-3 overflow-hidden">
-                <img src="/assets/iitm.png" alt="IITM" className="w-full h-full object-cover" />
+              <div className="relative w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-gray-300 flex items-center justify-center mb-3 overflow-hidden">
+                <span className="text-sm font-bold text-gray-800">SQ</span>
+                <img
+                  src="/assets/sequoia.png"
+                  alt="Sequoia Consulting Group"
+                  onError={(e) => {
+                    e.currentTarget.style.display = "none";
+                  }}
+                  className="absolute inset-0 w-full h-full object-cover"
+                />
               </div>
               <h3 className="font-semibold text-base sm:text-lg text-center text-black">
-                Diploma in Data Science and Prog., IIT Madras
+                Intern — Sequoia Consulting Group
               </h3>
-              <p className="text-gray-800 text-sm mt-2 font-medium">CGPA: 7.3</p>
-              <p className="text-blue-600 text-xs mt-1 font-semibold">2022-Present</p>
+              <p className="text-gray-800 text-sm mt-2 font-medium">Backend Developer</p>
+              <p className="text-blue-600 text-xs mt-1 font-semibold">Apr 2025 – Apr 2026</p>
+              <a
+                href="https://tan-ivett-94.tiiny.site/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-600 hover:underline text-xs mt-1.5 font-semibold"
+              >
+                Recommendation ↗
+              </a>
             </div>
           </div>
         </div>
 
-        {/* Converging lines to Sequoia - Hidden on mobile */}
+        {/* Converging lines to Attack Capital - Hidden on mobile */}
         <div className="hidden md:block relative w-full h-20 flex justify-center">
           <svg
             className="absolute top-0 left-1/2 -translate-x-1/2"
@@ -106,14 +129,20 @@ export default function Experience() {
         {/* Mobile: Simple line */}
         <div className="md:hidden w-1 h-8 bg-black"></div>
 
-        {/* Row 4: Sequoia */}
+        {/* Row 4: Attack Capital */}
         <div className="bg-white/10 backdrop-blur-md p-4 sm:p-6 rounded-2xl flex flex-col items-center w-full max-w-xs sm:w-64 shadow-lg border border-white/20">
           <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-gray-300 flex items-center justify-center mb-3 overflow-hidden">
-            <img src="/assets/sequoia.png" alt="Sequoia" className="w-full h-full object-cover" />
+            <img
+              src={attackCapitalLogo}
+              alt="Attack Capital"
+              className="w-full h-full object-cover"
+            />
           </div>
-          <h3 className="font-semibold text-base sm:text-lg text-center text-black">Intern — Sequoia</h3>
-          <p className="text-gray-800 text-sm mt-2 font-medium">Frontend Developer</p>
-          <p className="text-blue-600 text-xs mt-1 font-semibold">April 2025 - Present</p>
+          <h3 className="font-semibold text-base sm:text-lg text-center text-black">
+            Attack Capital
+          </h3>
+          <p className="text-gray-800 text-sm mt-2 font-medium">Full Stack Developer</p>
+          <p className="text-blue-600 text-xs mt-1 font-semibold">Apr 2026 – Oct 2026</p>
         </div>
       </div>
     </section>

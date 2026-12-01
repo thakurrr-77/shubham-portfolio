@@ -11,7 +11,7 @@ export default function Hero() {
 
   useEffect(() => {
     const typed = new Typed(typedEl.current, {
-      strings: ["React Developer...", "Data Evangelist...", "AI/ML Enthusiast...", "Full-Stack Developer..."],
+      strings: ["Software engineer...", "Backend Developer...", "AI Enthusiast...", "Full-Stack Developer..."],
       typeSpeed: 70,
       backSpeed: 50,
       loop: true,
@@ -42,9 +42,9 @@ export default function Hero() {
   };
 
   const socialLinks = [
-    { icon: <FaGithub size={28} />, url: "https://github.com/Shahid6174" },
-    { icon: <FaLinkedin size={28} />, url: "https://linkedin.com/in/mohammed-shahid-68881621b/" },
-    { icon: <FaInstagram size={28} />, url: "https://instagram.com/shahid__6174" },
+    { icon: <FaGithub size={28} />, url: "https://github.com/thakurrr-77" },
+    { icon: <FaLinkedin size={28} />, url: "https://www.linkedin.com/in/shubham-thakur-101144245/" },
+    { icon: <FaInstagram size={28} />, url: "https://instagram.com/" }, // Update with your Instagram URL later
   ];
 
   return (
@@ -76,7 +76,7 @@ export default function Hero() {
         {/* Text Content - Second on mobile, left on desktop */}
         <div className="flex-[1.5] text-center md:text-left space-y-4 order-2 md:order-1">
           <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-[#1F2937]">
-            Hey! I am <span className="text-[#4A90E2]">Shahid</span>
+            Hey! I am <span className="text-[#4A90E2]">SHUBHAM</span>
           </h1>
           <h2 className="mt-4 md:mt-6 font-bold text-lg sm:text-xl md:text-2xl text-[#3A78C2] font-mono min-h-[2rem]">
             <span ref={typedEl}></span>
@@ -111,11 +111,11 @@ export default function Hero() {
               <Phone className="w-5 h-5" />
             </a>
             <a
-              href="/assets/Shahid6174_resume.pdf"
-              download="Mohammed_Shahid_Resume.pdf"
+              href="/assets/Shubham_resume.pdf"
+              download="Shubham_Thakur_resume.pdf"
               className="flex items-center justify-center gap-2 px-6 py-3 rounded-2xl border-2 border-black text-black font-semibold transition-all duration-300 hover:bg-black hover:text-white"
             >
-              Download Résumé
+              Download Resume
             </a>
           </div>
         </div>

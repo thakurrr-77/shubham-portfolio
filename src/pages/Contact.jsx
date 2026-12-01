@@ -64,23 +64,55 @@ export default function Contact() {
               <h4 className="text-lg font-semibold text-[#4A90E2] mb-1">
                 Email
               </h4>
-              <p className="text-gray-700 break-words">
-                mdshahid.mds25@gmail.com
-              </p>
+              <a
+                href="mailto:shubhamrthakur081@gmail.com"
+                className="text-gray-700 hover:text-[#4A90E2] transition break-words"
+              >
+                shubhamrthakur081@gmail.com
+              </a>
             </div>
 
             <div>
               <h4 className="text-lg font-semibold text-[#4A90E2] mb-1">
                 Phone
               </h4>
-              <p className="text-gray-700">+91 86606 33473</p>
+              <a
+                href="tel:+918091274577"
+                className="text-gray-700 hover:text-[#4A90E2] transition"
+              >
+                +91 80912 74577
+              </a>
             </div>
 
             <div>
               <h4 className="text-lg font-semibold text-[#4A90E2] mb-1">
                 Location
               </h4>
-              <p className="text-gray-700">Bangalore, India</p>
+              <p className="text-gray-700">Hamirpur, Himachal Pradesh</p>
+            </div>
+
+            <div>
+              <h4 className="text-lg font-semibold text-[#4A90E2] mb-1">
+                Profiles
+              </h4>
+              <div className="flex flex-wrap gap-4">
+                <a
+                  href="https://www.linkedin.com/in/shubham-thakur-101144245/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-gray-700 hover:text-[#4A90E2] font-medium transition underline underline-offset-4"
+                >
+                  LinkedIn
+                </a>
+                <a
+                  href="https://github.com/thakurrr-77"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-gray-700 hover:text-[#4A90E2] font-medium transition underline underline-offset-4"
+                >
+                  GitHub
+                </a>
+              </div>
             </div>
           </div>
         </div>
